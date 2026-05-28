@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style2.css">
+    <script src="script2.js"></script>
+    <title>top 100 absolute cinema</title>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">🎬</div>
+                    <div>
+                        <div class="logo-text"><span>Cinema</span></div>
+                        <div class="logo-subtitle">мир кино</div>
+                    </div>
+                </a>
+                <button class="burger-btn" id="burgerBtn">
+                    <span></span><span></span><span></span>
+                </button>
+                <nav class="nav-menu" id="navMenu">
+                    <a href="index.html" class="nav-link active">top 100</a>
+                    <a href="actors.html" class="nav-link">Актёры</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <main>
+        <div class="container">
+            <div class="hero">
+                <h1>top 100 films</h1>
+                <p>Рейтинг составлен нашими зрителями</p>
+            </div>
+
+            <div class="movies-section">
+                <h2 class="section-title">Лучшие фильмы</h2>
+                <div class="movies-grid" id="moviesGrid">
+                    <div class="loader"><div class="loader-spinner"></div><p>Загрузка фильмов...</p></div>
+                </div>
+                <div class="pagination" id="pagination"></div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

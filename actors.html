@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style3.css">
+    <script src="scrip3.js"></script>
+    <title>Cinema</title>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">🎬</div>
+                    <div>
+                        <div class="logo-text"><span>Cinema</span></div>
+                        <div class="logo-subtitle">cinema</div>
+                    </div>
+                </a>
+                <button class="burger-btn" id="burgerBtn">
+                    <span></span><span></span><span></span>
+                </button>
+                <nav class="nav-menu" id="navMenu">
+                    <a href="index.html" class="nav-link">top 100</a>
+                    <a href="actors.html" class="nav-link active">Актёры</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="hero">
+                <h1>Популярные актёры</h1>
+            </div>
+
+            <div class="actors-section">
+                <h2 class="section-title">Главные герои</h2>
+                <div class="actors-grid" id="actorsGrid">
+                    <div class="loader"><div class="loader-spinner"></div><p>Загрузка...</p></div>
+                </div>
+                <div class="pagination" id="pagination"></div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

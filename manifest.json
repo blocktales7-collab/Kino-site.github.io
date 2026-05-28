@@ -1,0 +1,16 @@
+{
+    "name": "Movies",
+    "short_name": "mov",
+    "description": "i forgot 💀",
+    "display": "standalone",
+    "background_color": "#21201E",
+    "theme_color": "#10101E",
+    "orientation": "landscape",
+    "icons": [
+        {
+            "src": "icon.png",
+            "sizes": "85x96",
+            "type": "image/png"
+        }
+    ]
+}
